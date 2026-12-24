@@ -20,7 +20,7 @@ namespace TestProject
             
             // Set up the test database connection and initialize the context
             var options = new DbContextOptionsBuilder<dbSHOPContext>()
-                .UseSqlServer("Server=.;Database=215949413_SHOP_Test;Trusted_Connection=True;TrustServerCertificate=True;")
+                .UseSqlServer("Server=.;Database=123_SHOP_Test;Trusted_Connection=True;TrustServerCertificate=True;")
                 //.UseSqlServer("Data Source=srv2\\pupils;Initial Catalog=123_SHOP_TEST;Integrated Security=True;Trust Server Certificate=True")
                 .Options;
             Context = new dbSHOPContext(options);
