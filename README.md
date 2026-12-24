@@ -159,7 +159,7 @@ High reliability maintained using **xUnit** with a comprehensive testing strateg
 
 Covered: `User`, `Product`, `Category`, `Order`, `Rating` repositories (unit + integration), plus `OrdersService` (server-side price check, Kafka publish) and `PasswordService` (BCrypt) — **38 tests**.
 
-Unit tests mock the `DbContext` with **Moq** / **Moq.EntityFrameworkCore**. Integration tests create a temporary database `215949413_SHOP_Test` on the local SQL Server (`Server=.`) and delete it when they finish.
+Unit tests mock the `DbContext` with **Moq** / **Moq.EntityFrameworkCore**. Integration tests create a temporary database `123_SHOP_Test` on the local SQL Server (`Server=.`) and delete it when they finish.
 
 ---
 
